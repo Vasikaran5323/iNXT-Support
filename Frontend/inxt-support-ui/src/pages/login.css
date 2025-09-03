@@ -1,0 +1,70 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.login-wrapper {
+  @apply min-h-screen flex bg-gray-100;
+}
+
+.login-left {
+  @apply hidden md:flex w-[75%] h-screen items-end justify-center overflow-hidden pt-20;
+  padding: 0;
+  margin: 0;
+}
+
+.login-gif {
+  @apply w-[90%] h-[90%] object-contain object-center;
+  margin-bottom: 2rem;
+}
+
+.login-right {
+  @apply w-full md:w-[25%] max-w-xs flex flex-col justify-center items-center px-8 mr-2;
+  margin-left: -30px;
+}
+
+.login-title {
+  @apply text-3xl font-bold mb-6 text-center text-gray-800;
+}
+
+.login-form {
+  @apply space-y-5 w-full;
+}
+
+.login-label {
+  @apply text-gray-700 font-medium text-sm mb-2 block;
+}
+
+.login-input {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+
+.login-password-wrapper {
+  @apply relative;
+}
+
+.password-icon-button {
+  @apply absolute right-3 top-[38px] text-indigo-500 cursor-pointer;
+}
+
+.forgot-link {
+  @apply text-sm text-indigo-600 hover:underline float-right;
+}
+
+.login-button {
+  @apply w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition;
+}
+
+.login-logo-top-left {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 120px;
+  height: auto;
+  padding: 8px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  z-index: 10;
+}

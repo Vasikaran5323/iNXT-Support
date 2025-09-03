@@ -1,0 +1,70 @@
+/* UserTable.module.css */
+
+.userTableWrapper {
+  @apply w-full overflow-x-auto;
+}
+
+.userTable {
+  @apply w-full min-w-[700px] border-collapse text-gray-700;
+}
+
+.userTable th {
+  @apply py-3 px-4 text-left text-[13px] font-semibold bg-indigo-100 text-gray-700 uppercase;
+  /* Remove vertical lines in header */
+}
+
+.userTable td {
+  @apply py-2 px-4 text-[12px] border-b border-gray-300;
+}
+
+/* Row striping */
+.userTable tr:nth-child(even) {
+  @apply bg-gray-50;
+}
+
+.userTable tr:hover {
+  @apply bg-gray-100 transition;
+}
+
+/* Remove vertical lines from all columns in header */
+.userTable th {
+  border-right: none !important;
+}
+
+/* Remove vertical line in last column (Action) for data rows */
+.userTable td:last-child {
+  border-right: none !important;
+}
+
+/* Add horizontal line between rows */
+.userTable tr {
+  @apply border-b border-gray-200;
+}
+
+.userTable .roleBadge {
+  @apply inline-block px-2 py-0.5 rounded-full text-[12px] font-semibold bg-green-100 text-green-800;
+}
+
+.userTable .statusBadge {
+  @apply inline-block px-2 py-0.5 rounded-full text-[12px] font-semibold;
+}
+
+.userTable .statusActive {
+  @apply bg-blue-100 text-blue-700;
+}
+
+.userTable .statusFrozen {
+  @apply bg-gray-200 text-gray-500;
+}
+
+.actionButton {
+  @apply p-2 rounded-full transition flex items-center justify-center border shadow-sm;
+}
+
+.editButton {
+  @apply bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border-indigo-300 shadow hover:shadow-md;
+}
+
+.deleteButton {
+  @apply bg-red-50 text-red-700 hover:bg-red-100 border-red-300 shadow hover:shadow-md;
+}
